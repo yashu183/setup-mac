@@ -392,6 +392,8 @@ install_chrome() { install_app chrome "Google Chrome" googlechrome.dmg "https://
 install_brave()  { install_app brave "Brave Browser" Brave-Browser.dmg "https://laptop-updates.brave.com/latest/osx"; }
 install_vscode() { install_app vsc "Visual Studio Code" VSCode.zip "https://update.code.visualstudio.com/latest/darwin-universal/stable"; }
 install_postman() { brew_cask postman Postman; }
+install_antigravity() { brew_cask antigravity-ide "Antigravity IDE"; }
+install_zed()     { brew_cask zed Zed; }
 cleanup_brew_cache() {
   load_brew
   have_cmd brew || return $SKIP
@@ -424,6 +426,8 @@ step "Google Chrome"                 install_chrome
 step "Brave Browser"                 install_brave
 step "VS Code"                       install_vscode
 step "Postman"                       install_postman
+step "Antigravity IDE"               install_antigravity
+step "Zed"                           install_zed
 step "Homebrew cache cleanup"        cleanup_brew_cache
 
 # ---------------------------------------------------------------------------

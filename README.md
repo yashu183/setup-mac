@@ -71,7 +71,7 @@ Run it in Terminal, not piped, because it asks questions on the terminal.
 <tr>
 <td><code>~/.zshrc</code></td><td>Written by the script</td></tr>
 <tr>
-<td rowspan="4" valign="middle">Apps</td>
+<td rowspan="6" valign="middle">Apps</td>
 <td>Google Chrome (<code>.dmg</code>)</td><td>curl (direct download)</td></tr>
 <tr>
 <td>Brave (<code>.dmg</code>)</td><td>curl (direct download)</td></tr>
@@ -79,6 +79,10 @@ Run it in Terminal, not piped, because it asks questions on the terminal.
 <td>VS Code (<code>.zip</code>)</td><td>curl (direct download)</td></tr>
 <tr>
 <td>Postman</td><td>Homebrew cask</td></tr>
+<tr>
+<td>Antigravity IDE</td><td>Homebrew cask</td></tr>
+<tr>
+<td>Zed</td><td>Homebrew cask</td></tr>
 <tr>
 <td rowspan="1" valign="middle">Cleanup</td>
 <td><code>brew cleanup --prune=all --scrub</code></td><td>Homebrew</td></tr>
